@@ -1,0 +1,8 @@
+// Minimal stub: integrate real googleapis and OAuth flow for production
+async function createEventOnGoogleCalendar(/* refreshToken, event */) {
+  // Implement using googleapis OAuth2 client
+  // See: googleapis docs -> setCredentials({ refresh_token }) -> calendar.events.insert
+  return null;
+}
+
+module.exports = { createEventOnGoogleCalendar };
